@@ -1,179 +1,382 @@
-<!-- ... existing code ... -->
-                    <!-- CARD 2: Ordini Camerieri & Comande Rapide / Gestione Ordini Cucina -->
-                    <article class="app-card" data-app-id="ordini-camerieri" data-category="ristorazione" data-platform="pwa" data-keywords="ordini camerieri gestione ordini cucina comande sala tavoli smartphone palamare bar videordini 15 giorni">
-                        <div>
-                            <div class="card-header">
-                                <div class="app-icon icon-purple">
-                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                        <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                                        <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                                    </svg>
-                                </div>
-                                <div class="badges-group">
-                                    <span class="badge badge-pwa">Web App / PWA</span>
-                                    <span class="badge-version">v2.3 • Sala &amp; Cucina</span>
-                                </div>
-                            </div>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0A0E17">
+<title>Vetrina App — Caffè Museo</title>
+<meta name="description" content="App pensate e usate ogni giorno al Caffè Museo: ordini di cucina, ordini con QR, carico DDT e password. Provale con un link demo.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#0A0E17; --panel:#111827; --panel-2:#0E1420; --line:#222C40;
+  --ink:#E9EDF5; --muted:#9BA6BB;
+  --blue:#5B9BFF; --blue-ink:#07142B;
+  --orange:#FF9142; --orange-soft:rgba(255,145,66,.10);
+  --serif:'Fraunces',Georgia,serif; --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 
-                            <div class="card-body">
-                                <h2>Gestione Ordini Cucina &amp; Comande Camerieri</h2>
-                                <p class="card-desc">
-                                    Interfaccia rapida progettata per lo staff di sala e il monitor cucina: presa comande al tavolo con varianti, invio istantaneo ai reparti e avanzamento preparazione in tempo reale.
-                                </p>
-                    <!-- CARD 4: PassMiki — Gestore Password -->
-                    <article class="app-card" data-app-id="passmiki" data-category="sicurezza" data-platform="android" data-keywords="passmiki gestore password sicurezza vault pin offline apk android">
-                        <div>
-                            <div class="card-header">
-                                <div class="app-icon icon-amber">
-                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                                    </svg>
-                                </div>
-                                <div class="badges-group">
-                                    <span class="badge badge-android">Android APK</span>
-                                    <span class="badge-version">v1.4 • Offline</span>
-                                </div>
-                            </div>
+/* Header */
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.brand{font-family:var(--serif);font-size:1.15rem;font-weight:600;text-decoration:none}
+.top nav{display:flex;gap:22px;font-size:.95rem}
+.top nav a{text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--orange)}
 
-                            <div class="card-body">
-                                <h2>PassMiki — Gestore Password</h2>
-                                <p class="card-desc">
-                                    Cassaforte digitale locale per custodire credenziali, PIN aziendali e codici d'accesso in totale sicurezza direttamente sul dispositivo, senza server esterni.
-                                </p>
-                                <ul class="feature-list">
-                                    <li>
-                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                        <span>Archiviazione crittografata 100% locale sul dispositivo</span>
-                                    </li>
-                                    <li>
-                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                        <span>Generatore di password sicure e copia rapida negli appunti</span>
-                                    </li>
-                                    <li>
-                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                                        <span>Backup esportabile e nessuna pubblicità o abbonamento</span>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
+/* Hero */
+.hero{padding:88px 0 56px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.04;letter-spacing:-.02em;max-width:14ch}
+.hero p{margin-top:24px;max-width:56ch;font-size:1.15rem;color:var(--muted)}
+.hero .cta{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
 
-                        <div class="card-actions">
-                            <a href="https://github.com/caffemuseo/vetrina/raw/refs/heads/main/app-debug.apk" download="PassMiki.apk" class="btn btn-amber js-app-action" data-title="PassMiki — Gestore Password" data-type="apk" data-url="https://github.com/caffemuseo/vetrina/raw/refs/heads/main/app-debug.apk">
-                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                                <span>Scarica APK Android</span>
-                            </a>
-                        </div>
-                    </article>
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:10px;font:600 .96rem var(--sans);text-decoration:none;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink)}
+.btn:hover{border-color:var(--orange);color:var(--orange)}
+.btn.primary{background:var(--blue);color:var(--blue-ink);border-color:var(--blue)}
+.btn.primary:hover{background:#7DB0FF;border-color:#7DB0FF;color:var(--blue-ink)}
+.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
 
-                    <!-- MESSAGGIO NESSUN RISULTATO -->
-                    <div class="empty-state" id="emptyState">
-                        <h3>Nessuna applicazione trovata</h3>
-                        <p>Prova a cercare con un altro termine oppure seleziona "Tutte le App" nei filtri qui sopra.</p>
-                    </div>
-                </div>
+/* Toolbar */
+.toolbar{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:500 .92rem var(--sans);cursor:pointer}
+.chip:hover{color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--orange);color:#1A0C00;border-color:var(--orange)}
+.search{flex:1 1 240px;max-width:340px}
+.search input{width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:400 .98rem var(--sans)}
+.search input::placeholder{color:var(--muted)}
 
-                <!-- BANNER INFORMATIVO LINK DEMO SCADUTI & RICHIESTA VIA EMAIL -->
-                <section class="demo-support-banner" id="demoSupportBanner" data-support-email="info@caffemuseo.it" aria-label="Assistenza e rinnovo link demo">
-                    <div class="demo-support-content">
-                        <div class="demo-support-icon" aria-hidden="true">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                        </div>
-                        <div class="demo-support-text">
-                            <h3>Hai bisogno di un nuovo link di prova?</h3>
-                            <p>
-                                Se i link demo dovessero risultare scaduti, mandate pure un'email e vi verrà inviato subito un nuovo link di prova attivo.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="demo-support-actions">
-                        <a id="requestDemoEmailBtn" href="mailto:info@caffemuseo.it?subject=Richiesta%20nuovo%20link%20demo%20App&body=Salve%2C%20vorrei%20ricevere%20un%20nuovo%20link%20attivo%20per%20provare%20la%20demo%20di..." class="btn btn-cyan" style="flex: 0 1 auto; white-space: nowrap;">
-                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                            <span>Richiedi nuovo link demo via Email</span>
-                        </a>
-                        <button type="button" id="copySupportEmailBtn" class="btn btn-secondary" style="flex: 0 1 auto; white-space: nowrap;">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-                            <span id="supportEmailLabel">info@caffemuseo.it</span>
-                        </button>
-                    </div>
-                </section>
+/* Schede */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:28px;padding:40px 0 24px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 24px;background:var(--panel-2);border-bottom:1px solid var(--line)}
+.icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(91,155,255,.12);color:var(--blue)}
+.icon svg{width:26px;height:26px}
+.tags{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.tag{font-size:.82rem;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.tag.type{color:var(--blue);border-color:rgba(91,155,255,.4)}
+.body{padding:24px;display:flex;flex-direction:column;gap:16px;flex:1}
+.body h2{font-family:var(--serif);font-weight:600;font-size:1.45rem;line-height:1.2}
+.desc{color:var(--muted);font-size:.98rem}
+.features{list-style:none;padding:0;display:grid;gap:7px;font-size:.95rem}
+.features li{display:flex;gap:10px}
+.features li::before{content:"✓";color:var(--blue);font-weight:700}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:5px 18px;font-size:.9rem;border-top:1px solid var(--line);padding-top:14px}
+.facts dt{color:var(--orange);font-weight:600}
+.facts dd{margin:0}
 
-                <!-- SEZIONE GUIDA INSTALLAZIONE APK ANDROID -->
-<!-- ... existing code ... -->
-            <div class="modal-body">
-                <p>
-                    Modifica qui sotto l'<strong>Email per richiesta nuovi link demo</strong>, gli URL delle <strong>Web App / APK</strong>, i collegamenti ai <strong>Video Demo</strong> e gli eventuali <strong>PIN / Password di prova</strong>. Cliccando su <strong>Applica e Copia HTML Completo</strong> otterrai subito il codice aggiornato pronto da incollare su GitHub Pages.
-                </p>
+/* Accesso demo */
+.access{border:1px solid rgba(255,145,66,.45);background:var(--orange-soft);border-radius:12px;padding:14px 16px;display:grid;gap:10px}
+.access h3{font-size:.95rem;font-weight:600;color:var(--orange)}
+.cred{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cred .lbl{font-size:.88rem;color:var(--muted)}
+.cred .lbl b{display:block;color:var(--ink);font-weight:500}
+.copy{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 .95rem ui-monospace,SFMono-Regular,Menlo,monospace;cursor:pointer}
+.copy:hover{border-color:var(--orange);color:var(--orange)}
+.copy small{font:500 .78rem var(--sans);color:var(--muted)}
 
-                <div class="config-card" style="margin-bottom: 1rem; border-color: rgba(6, 182, 212, 0.35);">
-                    <div class="config-card-title">
-                        <span>Contatto Email per Rinnovo Link Demo Scaduti</span>
-                        <span class="badge badge-pwa">Banner Assistenza</span>
-                    </div>
-                    <div class="config-field">
-                        <label for="cfgSupportEmailInput">Indirizzo Email destinatario (pulsante Richiedi nuovo link demo)</label>
-                        <input type="email" id="cfgSupportEmailInput" class="config-input" value="info@caffemuseo.it" placeholder="tuaemail@esempio.it">
-                    </div>
-                </div>
+.actions{margin-top:auto;padding-top:4px;display:flex;gap:10px;flex-wrap:wrap}
+.actions .btn{flex:1 1 auto}
+.empty{display:none;text-align:center;padding:56px 0;color:var(--muted)}
+.empty h3{font-family:var(--serif);color:var(--ink);font-size:1.3rem;margin-bottom:6px}
 
-                <div class="config-list" id="configListContainer">
-                    <!-- Popolato dinamicamente via JavaScript dalle schede presenti nella pagina -->
-                </div>
-<!-- ... existing code ... -->
-            // Copia rapida indirizzo email assistenza nel banner
-            const demoSupportBanner = document.getElementById('demoSupportBanner');
-            const requestDemoEmailBtn = document.getElementById('requestDemoEmailBtn');
-            const copySupportEmailBtn = document.getElementById('copySupportEmailBtn');
-            const supportEmailLabel = document.getElementById('supportEmailLabel');
+/* Sezioni */
+section.block{padding:64px 0;border-top:1px solid var(--line)}
+section.block h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,3.5vw,2.4rem);letter-spacing:-.01em;margin-bottom:12px}
+section.block .lead{color:var(--muted);max-width:60ch}
+.steps{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;padding-top:16px;border-top:2px solid var(--blue)}
+.steps li::before{content:"Passo " counter(s);display:block;font-size:.85rem;color:var(--orange);font-weight:600;margin-bottom:4px}
+.steps strong{display:block;margin-bottom:4px}
+.steps span{color:var(--muted);font-size:.95rem}
 
-            if (copySupportEmailBtn && demoSupportBanner) {
-                copySupportEmailBtn.addEventListener('click', () => {
-                    const email = demoSupportBanner.getAttribute('data-support-email') || 'info@caffemuseo.it';
-                    const tempInput = document.createElement('textarea');
-                    tempInput.value = email;
-                    tempInput.style.position = 'fixed';
-                    tempInput.style.left = '-9999px';
-                    document.body.appendChild(tempInput);
-                    tempInput.select();
-                    document.execCommand('copy');
-                    document.body.removeChild(tempInput);
+.support{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:center;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:14px;padding:32px}
+.support h2{margin-bottom:6px!important;font-size:1.5rem!important}
+.support p{color:var(--muted);max-width:52ch}
+.support .row{display:flex;gap:10px;flex-wrap:wrap}
 
-                    showToastMessage(`Indirizzo email (${email}) copiato negli appunti!`);
-                });
-            }
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a:hover{color:var(--orange)}
 
-            let currentFilter = 'all';
-            let currentSearch = '';
-<!-- ... existing code ... -->
-            // Costruzione dinamica del pannello di configurazione link, video e riquadri demo
-            const configListContainer = document.getElementById('configListContainer');
-            const cfgSupportEmailInput = document.getElementById('cfgSupportEmailInput');
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:10px;opacity:0;pointer-events:none;transition:.25s;font-size:.95rem;z-index:10}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:560px){.top nav{display:none}.hero{padding-top:56px}.gallery{grid-template-columns:1fr}.card-top{padding:16px 18px}.body{padding:20px 18px}}
+</style>
+</head>
+<body>
 
-            function populateConfigModal() {
-                if (cfgSupportEmailInput && demoSupportBanner) {
-                    cfgSupportEmailInput.value = demoSupportBanner.getAttribute('data-support-email') || 'info@caffemuseo.it';
-                }
-                configListContainer.innerHTML = '';
-<!-- ... existing code ... -->
-            applyAndCopyBtn.addEventListener('click', () => {
-                try {
-                    // Aggiorna indirizzo email di assistenza nel banner
-                    if (cfgSupportEmailInput && demoSupportBanner && requestDemoEmailBtn && supportEmailLabel) {
-                        const newEmail = cfgSupportEmailInput.value.trim() || 'info@caffemuseo.it';
-                        demoSupportBanner.setAttribute('data-support-email', newEmail);
-                        supportEmailLabel.textContent = newEmail;
-                        requestDemoEmailBtn.setAttribute(
-                            'href',
-                            `mailto:${encodeURIComponent(newEmail)}?subject=Richiesta%20nuovo%20link%20demo%20App&body=Salve%2C%20vorrei%20ricevere%20un%20nuovo%20link%20attivo%20per%20provare%20la%20demo%20di...`
-                        );
-                    }
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">Caffè Museo</a>
+    <nav aria-label="Sezioni">
+      <a href="#app">App</a>
+      <a href="#installa">Installare l’APK</a>
+      <a href="#assistenza">Assistenza</a>
+    </nav>
+  </div>
+</header>
 
-                    // Aggiorna gli URL delle App
-                    document.querySelectorAll('.js-cfg-app-url').forEach(input => {
-<!-- ... existing code ... -->
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>App nate dietro al bancone.</h1>
+      <p>Strumenti semplici per bar e ristoranti, collaudati ogni giorno al Caffè Museo. Apri una demo, usa i dati di prova e guarda il video.</p>
+      <div class="cta">
+        <a class="btn primary" href="#app">Guarda le app</a>
+        <a class="btn" href="#assistenza">Richiedi un link demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="app" aria-label="Elenco app">
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="Filtra per tipo">
+          <button class="chip" data-filter="all" aria-pressed="true">Tutte</button>
+          <button class="chip" data-filter="pwa" aria-pressed="false">Web app</button>
+          <button class="chip" data-filter="android" aria-pressed="false">Android</button>
+        </div>
+        <div class="search">
+          <input id="search" type="search" placeholder="Cerca un’app" aria-label="Cerca un’app">
+        </div>
+      </div>
+
+      <div class="gallery" id="gallery"></div>
+      <div class="empty" id="empty">
+        <h3>Nessuna app trovata</h3>
+        <p>Cambia la ricerca oppure scegli “Tutte”.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="installa">
+    <div class="wrap">
+      <h2>Come installare l’APK su Android</h2>
+      <p class="lead">Le app Android si scaricano da qui, senza passare dal Play Store. Servono un minuto e un solo permesso.</p>
+      <ol class="steps">
+        <li><strong>Scarica il file</strong><span>Tocca “Scarica APK” sulla scheda dell’app e attendi la fine del download.</span></li>
+        <li><strong>Apri il file</strong><span>Dalle notifiche o dalla cartella Download, tocca il file con estensione .apk.</span></li>
+        <li><strong>Consenti l’installazione</strong><span>Se Android lo chiede, abilita “Installa app sconosciute” per il tuo browser.</span></li>
+        <li><strong>Avvia l’app</strong><span>Tocca Installa, poi Apri. L’icona resta nel menu delle app.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="assistenza">
+    <div class="wrap">
+      <div class="support">
+        <div>
+          <h2>Il link demo è scaduto?</h2>
+          <p>I link di prova hanno una durata limitata. Se risultano scaduti, mandaci un’email e ti invieremo un nuovo link attivo.</p>
+        </div>
+        <div class="row">
+          <a class="btn primary" id="mailBtn" href="#">Richiedi un nuovo link</a>
+          <button class="btn" id="copyMail" type="button"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Caffè Museo</span>
+    <a href="https://caffemuseo.carrd.co">Menu del bar</a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============ MODIFICA QUI ============
+   Per cambiare o aggiungere un’app basta toccare questo elenco.
+   - url vuoto ("")   = il pulsante mostra "Disponibile a breve"
+   - video vuoto ("") = il pulsante video non compare
+   - type: "pwa" (link web) oppure "android" (file APK)
+   - access: dati di prova mostrati nella scheda, con pulsante "copia"       */
+const SUPPORT_EMAIL = "info@caffemuseo.it";
+
+const APPS = [
+  {
+    type: "pwa",
+    title: "Gestione Ordini Cucina & Comande Camerieri",
+    version: "v2.3",
+    desc: "Il cameriere prende la comanda al tavolo dallo smartphone e la cucina la vede subito sul monitor.",
+    features: [
+      "Comande al tavolo con varianti e note",
+      "Invio istantaneo a bar e cucina",
+      "Avanzamento della preparazione in tempo reale"
+    ],
+    facts: { "Per": "Sala e cucina", "Demo": "Link valido 15 giorni" },
+    url: "https://caffemuseo.github.io/ordinidemo/?demo=7ed70f2ee6b94cb2",
+    cta: "Apri la demo",
+    video: "",   // <-- link del video "videordini"
+    keywords: "ordini camerieri cucina comande sala tavoli bar videordini",
+    icon: '<rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>'
+  },
+  {
+    type: "pwa",
+    title: "Ordini con QR",
+    version: "Demo",
+    desc: "Ordini con codice QR per bar e ristoranti, con accesso dedicato a cucina, bar, camerieri e gestore.",
+    features: [
+      "Ordini che partono dal QR del tavolo",
+      "PIN unico per lo staff: cucina, bar e camerieri",
+      "Area riservata al gestore con password"
+    ],
+    facts: { "Demo": "bar_demo_3", "Durata": "12 giorni", "Limite": "Massimo 6 tavoli" },
+    access: [
+      { label: "PIN staff", note: "cucina, bar, camerieri", value: "146823" },
+      { label: "Password gestore", note: "", value: "32nqm4qf" }
+    ],
+    accessTitle: "Dati per provare la demo (stesso link per staff e gestore)",
+    url: "https://caffemuseo.github.io/ordiniqr-demo/?demo=bardemo3",
+    cta: "Apri la demo",
+    video: "",   // <-- link del video "videoqr"
+    keywords: "ordini qr tavolo codice qr videoqr cucina bar camerieri gestore",
+    icon: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M20 20h1v1"/>'
+  },
+  {
+    type: "pwa",
+    title: "Carico e scarico DDT",
+    version: "Demo",
+    desc: "Carica i documenti di trasporto e tieni sotto controllo carico e scarico della merce.",
+    features: [
+      "Acquisizione dei DDT da file",
+      "Carico e scarico della merce",
+      "Inserimento manuale del lotto per la tracciabilità HACCP"
+    ],
+    facts: { "Per": "Magazzino e cucina", "Demo": "Fino a 5 file" },
+    access: [
+      { label: "PIN di prova", note: "per acquisire 5 file", value: "65674306" }
+    ],
+    accessTitle: "Dati per provare la demo",
+    url: "https://caffemuseo.github.io/carico-ddt/",
+    cta: "Apri la demo",
+    video: "",
+    keywords: "ddt carico scarico magazzino lotto haccp tracciabilità documenti trasporto",
+    icon: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/>'
+  },
+  {
+    type: "android",
+    title: "PassMiki — Gestore Password",
+    version: "v1.4",
+    desc: "Una cassaforte digitale per password, PIN e codici, che resta sul tuo telefono.",
+    features: [
+      "Dati cifrati e salvati solo sul dispositivo",
+      "Generatore di password sicure con copia rapida",
+      "Backup esportabile, senza pubblicità né abbonamenti"
+    ],
+    facts: { "Per": "Uso personale e aziendale", "Funziona su": "Android" },
+    url: "https://github.com/caffemuseo/vetrina/raw/refs/heads/main/app-debug.apk",
+    cta: "Scarica APK",
+    download: "PassMiki.apk",
+    video: "",
+    keywords: "passmiki password sicurezza vault pin offline apk android",
+    icon: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>'
+  }
+];
+
+const TYPE_LABEL = { pwa: "Web app", android: "App Android" };
+const gallery = document.getElementById('gallery');
+const empty = document.getElementById('empty');
+let filter = 'all', query = '';
+
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+function render(){
+  const q = query.trim().toLowerCase();
+  const list = APPS.filter(a =>
+    (filter === 'all' || a.type === filter) &&
+    (!q || (a.title + ' ' + a.desc + ' ' + a.keywords).toLowerCase().includes(q))
+  );
+  gallery.innerHTML = list.map(a => {
+    const facts = Object.entries(a.facts || {})
+      .map(([k,v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+    const ready = !!a.url;
+    const attrs = ready
+      ? `href="${esc(a.url)}"${a.download ? ` download="${esc(a.download)}"` : ' target="_blank" rel="noopener"'}`
+      : `href="#assistenza" aria-disabled="true"`;
+    const access = (a.access && a.access.length) ? `
+      <div class="access">
+        <h3>${esc(a.accessTitle || 'Dati per provare la demo')}</h3>
+        ${a.access.map(c => `
+        <div class="cred">
+          <span class="lbl"><b>${esc(c.label)}</b>${c.note ? esc(c.note) : ''}</span>
+          <button type="button" class="copy" data-copy="${esc(c.value)}" aria-label="Copia ${esc(c.label)}">${esc(c.value)} <small>copia</small></button>
+        </div>`).join('')}
+      </div>` : '';
+    const video = a.video ? `<a class="btn" href="${esc(a.video)}" target="_blank" rel="noopener">Guarda il video</a>` : '';
+    return `
+    <article class="card">
+      <div class="card-top">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${a.icon}</svg></div>
+        <div class="tags"><span class="tag type">${esc(TYPE_LABEL[a.type])}</span><span class="tag">${esc(a.version)}</span></div>
+      </div>
+      <div class="body">
+        <h2>${esc(a.title)}</h2>
+        <p class="desc">${esc(a.desc)}</p>
+        <ul class="features">${a.features.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>
+        <dl class="facts">${facts}</dl>
+        ${access}
+        <div class="actions">
+          <a class="btn primary" ${attrs}>${ready ? esc(a.cta) : 'Disponibile a breve'}</a>
+          ${video}
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+  empty.style.display = list.length ? 'none' : 'block';
+}
+
+document.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+  filter = b.dataset.filter;
+  document.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c === b));
+  render();
+}));
+document.getElementById('search').addEventListener('input', e => { query = e.target.value; render(); });
+
+const toast = document.getElementById('toast');
+function showToast(msg){
+  toast.textContent = msg; toast.classList.add('show');
+  clearTimeout(showToast.t); showToast.t = setTimeout(()=>toast.classList.remove('show'), 2200);
+}
+async function copyText(text, msg){
+  try { await navigator.clipboard.writeText(text); }
+  catch(e){
+    const t = document.createElement('textarea'); t.value = text; t.style.position='fixed'; t.style.left='-9999px';
+    document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove();
+  }
+  showToast(msg);
+}
+gallery.addEventListener('click', e => {
+  const b = e.target.closest('.copy');
+  if (b) copyText(b.dataset.copy, 'Copiato negli appunti');
+});
+
+/* Assistenza email */
+const subject = encodeURIComponent('Richiesta nuovo link demo');
+const body = encodeURIComponent('Salve, vorrei ricevere un nuovo link attivo per provare la demo di: ');
+document.getElementById('mailBtn').href = `mailto:${SUPPORT_EMAIL}?subject=${subject}&body=${body}`;
+const copyBtn = document.getElementById('copyMail');
+copyBtn.textContent = SUPPORT_EMAIL;
+copyBtn.addEventListener('click', () => copyText(SUPPORT_EMAIL, 'Indirizzo email copiato'));
+
+document.getElementById('year').textContent = new Date().getFullYear();
+render();
+</script>
+</body>
+</html>
