@@ -76,9 +76,6 @@
 </script>
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme:dark;
@@ -95,8 +92,10 @@
   --amber-soft:rgba(245,158,11,.10);
   --emerald:#34D399;
   --emerald-soft:rgba(52,211,153,.12);
-  --serif:'Fraunces',Georgia,serif;
-  --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --wa:#25D366;
+  --wa-ink:#051B0D;
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -119,7 +118,7 @@ header.top{
   border-bottom:1px solid var(--line);
 }
 header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
-.brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.2rem;font-weight:600;text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-size:1.22rem;font-weight:700;text-decoration:none}
 .brand-dot{width:10px;height:10px;border-radius:50%;background:var(--amber);box-shadow:0 0 12px var(--amber)}
 .top nav{display:flex;gap:24px;font-size:.95rem}
 .top nav a{text-decoration:none;color:var(--muted);transition:.18s}
@@ -135,9 +134,9 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;h
   margin-bottom:20px;
 }
 .hero h1{
-  font-family:var(--serif);font-weight:600;
+  font-family:var(--serif);font-weight:700;
   font-size:clamp(2.5rem,6vw,4.5rem);
-  line-height:1.05;letter-spacing:-.025em;max-width:15ch;
+  line-height:1.06;letter-spacing:-.02em;max-width:15ch;
 }
 .hero h1 span{color:var(--amber)}
 .hero p{margin-top:22px;max-width:58ch;font-size:1.14rem;color:var(--muted)}
@@ -160,6 +159,18 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;h
   background:linear-gradient(135deg, var(--amber-hover), var(--amber));
   color:var(--amber-ink);transform:translateY(-1px);
   box-shadow:0 8px 24px rgba(245,158,11,.32);
+}
+.btn.whatsapp{
+  background:var(--wa);
+  color:var(--wa-ink);
+  border-color:transparent;
+  box-shadow:0 6px 20px rgba(37,211,102,.20);
+}
+.btn.whatsapp:hover{
+  background:#2EE573;
+  color:var(--wa-ink);
+  transform:translateY(-1px);
+  box-shadow:0 8px 24px rgba(37,211,102,.30);
 }
 .btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
 
@@ -211,7 +222,7 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;h
 .tag.type.android{color:var(--amber);background:var(--amber-soft);border-color:rgba(245,158,11,.3)}
 
 .body{padding:24px;display:flex;flex-direction:column;gap:16px;flex:1;min-width:0}
-.body h2{font-family:var(--serif);font-weight:600;font-size:1.45rem;line-height:1.22}
+.body h2{font-family:var(--serif);font-weight:700;font-size:1.42rem;line-height:1.25}
 .desc{color:var(--muted);font-size:.97rem}
 .features{list-style:none;padding:0;display:grid;gap:8px;font-size:.94rem}
 .features li{display:flex;gap:10px;align-items:flex-start}
@@ -248,7 +259,7 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;h
 
 /* Sezioni */
 section.block{padding:64px 0;border-top:1px solid var(--line)}
-section.block h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3.5vw,2.35rem);letter-spacing:-.015em;margin-bottom:12px}
+section.block h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.7rem,3.5vw,2.35rem);letter-spacing:-.015em;margin-bottom:12px}
 section.block .lead{color:var(--muted);max-width:60ch}
 .steps{margin-top:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;list-style:none;padding:0;counter-reset:s}
 .steps li{counter-increment:s;padding:20px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
@@ -270,14 +281,36 @@ section.block .lead{color:var(--muted);max-width:60ch}
 .contacts a:hover{text-decoration:underline}
 
 footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:.92rem}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer .links{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
 footer a:hover{color:var(--amber)}
+.btn-mini{
+  padding:6px 12px;border-radius:8px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink);font:600 .84rem var(--sans);
+  cursor:pointer;transition:.18s;
+}
+.btn-mini:hover{border-color:var(--amber);color:var(--amber)}
+.link-btn{
+  background:none;border:none;padding:0;color:var(--muted);font:inherit;
+  cursor:pointer;text-decoration:underline;text-underline-offset:3px;
+}
+.link-btn:hover{color:var(--amber)}
 
-dialog.player{width:min(900px,94vw);padding:0;border:1px solid var(--line-hover);border-radius:18px;background:var(--panel);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.7)}
-dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
+dialog.player, dialog.privacy-modal{
+  width:min(900px,94vw);padding:0;border:1px solid var(--line-hover);
+  border-radius:18px;background:var(--panel);color:var(--ink);
+  box-shadow:0 24px 60px rgba(0,0,0,.7);
+  margin:auto;
+}
+dialog.privacy-modal{width:min(640px,94vw)}
+dialog::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
 .player-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
-.player-head h3{font-family:var(--serif);font-size:1.15rem;font-weight:600}
+.player-head h3{font-family:var(--serif);font-size:1.15rem;font-weight:700}
 .player video{display:block;width:100%;max-height:75vh;background:#000}
+.privacy-body{padding:22px 24px;display:grid;gap:14px;font-size:.95rem;color:var(--muted);max-height:75vh;overflow-y:auto}
+.privacy-body h4{color:var(--ink);font-size:1rem;margin-top:4px}
+.privacy-body strong{color:var(--ink)}
+
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--amber);color:var(--amber-ink);font-weight:600;padding:12px 20px;border-radius:10px;opacity:0;pointer-events:none;transition:.25s;font-size:.95rem;z-index:30;box-shadow:0 10px 25px rgba(0,0,0,.4)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
@@ -305,6 +338,7 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
       <p>Soluzioni web e Android per gestione ordini cucina, comande camerieri al tavolo, ordini con QR code, carico scarico DDT con tracciabilità HACCP e sicurezza password. Collaudate ogni giorno al Caffè Museo.</p>
       <div class="cta">
         <a class="btn primary" href="#app">Guarda le app</a>
+        <a class="btn whatsapp" id="heroWaBtn" href="#" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
         <a class="btn" href="#assistenza">Richiedi un link demo</a>
       </div>
     </div>
@@ -348,15 +382,16 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
     <div class="wrap">
       <div class="support">
         <div>
-          <h2>Il link demo è scaduto?</h2>
-          <p>I link di prova hanno una durata limitata. Se risultano scaduti o vuoi attivare un gestionale per il tuo locale, scrivici e ti invieremo un nuovo link attivo.</p>
+          <h2>Il link demo è scaduto o vuoi attivare un’app?</h2>
+          <p>I link di prova hanno una durata limitata. Scrivici su WhatsApp o via email per ricevere subito un nuovo link attivo o informazioni per il tuo locale.</p>
           <p class="contacts">
             <a href="mailto:miklacaffe@gmail.com">miklacaffe@gmail.com</a>
             <a href="tel:+393479053477">347 905 3477</a>
           </p>
         </div>
         <div class="row">
-          <a class="btn primary" id="mailBtn" href="#">Richiedi un nuovo link</a>
+          <a class="btn whatsapp" id="waBtn" href="#" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+          <a class="btn primary" id="mailBtn" href="#">Invia Email</a>
           <button class="btn" id="copyMail" type="button"></button>
         </div>
       </div>
@@ -366,8 +401,12 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year"></span> Caffè Museo — Software per bar, caffetterie e ristoranti</span>
-    <a href="https://caffemuseo.carrd.co" rel="noopener">Menu del bar</a>
+    <span>© <span id="year"></span> Caffè Museo — Borgo Cavour 14, Treviso</span>
+    <div class="links">
+      <button type="button" class="btn-mini" id="shareSite">Copia link vetrina</button>
+      <button type="button" class="link-btn" id="openPrivacy">Informativa Privacy</button>
+      <a href="https://caffemuseo.carrd.co" rel="noopener">Menu del bar</a>
+    </div>
   </div>
 </footer>
 
@@ -379,10 +418,28 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
   <video id="playerVideo" controls playsinline preload="none"></video>
 </dialog>
 
+<dialog class="privacy-modal" id="privacyModal" aria-labelledby="privacyTitle">
+  <div class="player-head">
+    <h3 id="privacyTitle">Informativa Privacy &amp; Cookie</h3>
+    <button type="button" class="btn" id="privacyClose">Chiudi</button>
+  </div>
+  <div class="privacy-body">
+    <p><strong>Titolare del trattamento:</strong> Caffè Museo — Borgo Cavour 14, Treviso (TV). Contatti: <a href="mailto:miklacaffe@gmail.com">miklacaffe@gmail.com</a> — Tel. 347 905 3477.</p>
+    <h4>Nessun cookie di tracciamento</h4>
+    <p>Questo sito vetrina non utilizza cookie di profilazione, cookie pubblicitari né strumenti di tracciamento analitico di terze parti, e non carica font da server esterni. Pertanto non è richiesto alcun banner di consenso preventivo.</p>
+    <h4>Dati forniti volontariamente dall’utente</h4>
+    <p>Qualora l’utente decida volontariamente di contattare il Titolare tramite email, telefono o WhatsApp per richiedere un nuovo link demo o informazioni sui software, i dati di contatto forniti saranno utilizzati esclusivamente per rispondere alla richiesta e non saranno ceduti a terzi né usati per finalità pubblicitarie.</p>
+    <h4>Diritti dell’interessato</h4>
+    <p>Ai sensi del Regolamento (UE) 2016/679 (GDPR), l’utente può richiedere in qualsiasi momento l’accesso, la rettifica o la cancellazione dei propri dati scrivendo a <strong>miklacaffe@gmail.com</strong>.</p>
+  </div>
+</dialog>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 const SUPPORT_EMAIL = "miklacaffe@gmail.com";
+const WHATSAPP_NUMBER = "393479053477";
+const SITE_URL = "https://caffemuseo.github.io/vetrina/";
 
 const APPS = [
   {
@@ -566,12 +623,28 @@ document.getElementById('playerClose').addEventListener('click', () => player.cl
 player.addEventListener('close', closePlayer);
 player.addEventListener('click', e => { if (e.target === player) player.close(); });
 
+/* Privacy modal */
+const privacyModal = document.getElementById('privacyModal');
+document.getElementById('openPrivacy').addEventListener('click', () => privacyModal.showModal());
+document.getElementById('privacyClose').addEventListener('click', () => privacyModal.close());
+privacyModal.addEventListener('click', e => { if (e.target === privacyModal) privacyModal.close(); });
+
+/* Contatti e Condivisione */
+const waText = encodeURIComponent("Ciao, ho visto la vetrina app del Caffè Museo e vorrei ricevere informazioni o un link demo.");
+const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waText}`;
+document.getElementById('waBtn').href = waUrl;
+document.getElementById('heroWaBtn').href = waUrl;
+
 const subject = encodeURIComponent('Richiesta nuovo link demo');
 const body = encodeURIComponent('Salve, vorrei ricevere un nuovo link attivo per provare la demo di: ');
 document.getElementById('mailBtn').href = `mailto:${SUPPORT_EMAIL}?subject=${subject}&body=${body}`;
 const copyBtn = document.getElementById('copyMail');
 copyBtn.textContent = SUPPORT_EMAIL;
 copyBtn.addEventListener('click', () => copyText(SUPPORT_EMAIL, 'Indirizzo email copiato'));
+
+document.getElementById('shareSite').addEventListener('click', () => {
+  copyText(SITE_URL, 'Link della vetrina copiato negli appunti');
+});
 
 document.getElementById('year').textContent = new Date().getFullYear();
 render();
