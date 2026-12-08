@@ -5,8 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0D0B0A">
-<title>Vetrina App — Caffè Museo (Restyling Caldo)</title>
-<meta name="description" content="App pensate e usate ogni giorno al Caffè Museo: ordini di cucina, ordini con QR, carico DDT e password. Provale con un link demo.">
+<title>App per Bar e Ristoranti — Ordini QR, Comande, DDT e HACCP | Caffè Museo</title>
+<meta name="description" content="Software e app pratiche per bar e ristoranti: gestione ordini cucina e comande camerieri, menu e ordini al tavolo con QR code, carico scarico DDT e tracciabilità HACCP, gestore password Android.">
+<meta name="keywords" content="app bar ristoranti, gestione ordini cucina, comande camerieri smartphone, ordini qr code tavolo, carico scarico ddt fatture, tracciabilità lotti haccp, software gestionale bar, gestore password android">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://caffemuseo.github.io/vetrina/">
+
+<!-- Open Graph / Condivisione Social e WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="App per Bar e Ristoranti — Caffè Museo">
+<meta property="og:description" content="Gestione ordini cucina e camerieri, ordini al tavolo con QR code, carico/scarico DDT con tracciabilità HACCP e gestore password Android. Prova subito le demo online.">
+<meta property="og:url" content="https://caffemuseo.github.io/vetrina/">
+
+<!-- Dati Strutturati per Google (Schema.org) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Vetrina App per Bar e Ristoranti — Caffè Museo",
+  "url": "https://caffemuseo.github.io/vetrina/",
+  "description": "Raccolta di web app e applicazioni Android per la gestione di bar, caffetterie e ristoranti.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Gestione Ordini Cucina & Comande Camerieri",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Android, iOS",
+        "description": "App per prendere comande al tavolo dallo smartphone con invio istantaneo a bar e monitor cucina."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Ordini con QR per Bar e Ristoranti",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, Android, iOS",
+        "description": "Sistema di ordinazione al tavolo tramite QR code con accessi dedicati per cucina, bar, camerieri e gestore."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "Carico Scarico DDT, Fatture e Tracciabilità HACCP",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Gestione carico e scarico merce da DDT e fatture fornitori con registrazione manuale dei lotti per tracciabilità HACCP."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "SoftwareApplication",
+        "name": "PassMiki — Gestore Password Offline",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Android",
+        "description": "Cassaforte digitale cifrata sul dispositivo per password, PIN e codici senza abbonamenti né pubblicità."
+      }
+    }
+  ]
+}
+</script>
+
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,7 +140,7 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;h
   line-height:1.05;letter-spacing:-.025em;max-width:15ch;
 }
 .hero h1 span{color:var(--amber)}
-.hero p{margin-top:22px;max-width:56ch;font-size:1.14rem;color:var(--muted)}
+.hero p{margin-top:22px;max-width:58ch;font-size:1.14rem;color:var(--muted)}
 .hero .cta{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
 
 .btn{
@@ -234,7 +302,7 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
     <div class="wrap">
       <div class="eyebrow">☕ Software per Bar &amp; Ristorazione</div>
       <h1>App nate <span>dietro al bancone.</span></h1>
-      <p>Strumenti semplici per bar e ristoranti, collaudati ogni giorno al Caffè Museo. Apri una demo, usa i dati di prova e guarda il video.</p>
+      <p>Soluzioni web e Android per gestione ordini cucina, comande camerieri al tavolo, ordini con QR code, carico scarico DDT con tracciabilità HACCP e sicurezza password. Collaudate ogni giorno al Caffè Museo.</p>
       <div class="cta">
         <a class="btn primary" href="#app">Guarda le app</a>
         <a class="btn" href="#assistenza">Richiedi un link demo</a>
@@ -251,7 +319,7 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
           <button class="chip" data-filter="android" aria-pressed="false">Android</button>
         </div>
         <div class="search">
-          <input id="search" type="search" placeholder="Cerca un’app..." aria-label="Cerca un’app">
+          <input id="search" type="search" placeholder="Cerca un’app (es. QR, DDT, ordini)..." aria-label="Cerca un’app">
         </div>
       </div>
 
@@ -266,7 +334,7 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
   <section class="block" id="installa">
     <div class="wrap">
       <h2>Come installare l’APK su Android</h2>
-      <p class="lead">Le app Android si scaricano da qui, senza passare dal Play Store. Servono un minuto e un solo permesso.</p>
+      <p class="lead">Le app Android si scaricano direttamente da questa pagina, senza passare dal Play Store. Servono un minuto e un solo permesso.</p>
       <ol class="steps">
         <li><strong>Scarica il file</strong><span>Tocca “Scarica APK” sulla scheda dell’app e attendi la fine del download.</span></li>
         <li><strong>Apri il file</strong><span>Dalle notifiche o dalla cartella Download, tocca il file con estensione .apk.</span></li>
@@ -281,7 +349,7 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
       <div class="support">
         <div>
           <h2>Il link demo è scaduto?</h2>
-          <p>I link di prova hanno una durata limitata. Se risultano scaduti, mandaci un’email e ti invieremo un nuovo link attivo.</p>
+          <p>I link di prova hanno una durata limitata. Se risultano scaduti o vuoi attivare un gestionale per il tuo locale, scrivici e ti invieremo un nuovo link attivo.</p>
           <p class="contacts">
             <a href="mailto:miklacaffe@gmail.com">miklacaffe@gmail.com</a>
             <a href="tel:+393479053477">347 905 3477</a>
@@ -298,8 +366,8 @@ dialog.player::backdrop{background:rgba(5,4,3,.85);backdrop-filter:blur(4px)}
 
 <footer>
   <div class="wrap">
-    <span>© <span id="year"></span> Caffè Museo</span>
-    <a href="https://caffemuseo.carrd.co">Menu del bar</a>
+    <span>© <span id="year"></span> Caffè Museo — Software per bar, caffetterie e ristoranti</span>
+    <a href="https://caffemuseo.carrd.co" rel="noopener">Menu del bar</a>
   </div>
 </footer>
 
@@ -321,26 +389,26 @@ const APPS = [
     type: "pwa",
     title: "Gestione Ordini Cucina & Comande Camerieri",
     version: "v2.3",
-    desc: "Il cameriere prende la comanda al tavolo dallo smartphone e la cucina la vede subito sul monitor.",
+    desc: "Il cameriere prende la comanda al tavolo dallo smartphone e la cucina la vede subito sul monitor in tempo reale.",
     features: [
-      "Comande al tavolo con varianti e note",
-      "Invio istantaneo a bar e cucina",
+      "Comande al tavolo con varianti, aggiunte e note",
+      "Invio istantaneo a bar e monitor cucina",
       "Avanzamento della preparazione in tempo reale"
     ],
-    facts: { "Per": "Sala e cucina", "Demo": "Link valido 15 giorni" },
+    facts: { "Per": "Sala, bar e cucina", "Demo": "Link valido 15 giorni" },
     url: "https://caffemuseo.github.io/ordinidemo/?demo=7ed70f2ee6b94cb2",
     cta: "Apri la demo",
     video: "videordini.mp4",
-    keywords: "ordini camerieri cucina comande sala tavoli bar videordini",
+    keywords: "ordini camerieri cucina comande sala tavoli bar videordini smartphone",
     icon: '<rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>'
   },
   {
     type: "pwa",
-    title: "Ordini con QR",
+    title: "Ordini con QR per Bar e Ristoranti",
     version: "Demo",
-    desc: "Ordini con codice QR per bar e ristoranti, con accesso dedicato a cucina, bar, camerieri e gestore.",
+    desc: "Menu digitale e ordini al tavolo con codice QR per bar e ristoranti, con accesso dedicato a cucina, bar, camerieri e gestore.",
     features: [
-      "Ordini che partono dal QR del tavolo",
+      "Ordini che partono dal QR code del tavolo",
       "PIN unico per lo staff: cucina, bar e camerieri",
       "Area riservata al gestore con password"
     ],
@@ -353,17 +421,17 @@ const APPS = [
     url: "https://caffemuseo.github.io/ordiniqr-demo/?demo=bardemo3",
     cta: "Apri la demo",
     video: "videoqr.mp4",
-    keywords: "ordini qr tavolo codice qr videoqr cucina bar camerieri gestore",
+    keywords: "ordini qr tavolo codice qr videoqr cucina bar camerieri gestore menu digitale",
     icon: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M20 20h1v1"/>'
   },
   {
     type: "pwa",
-    title: "Carico scarico DDT e Fatture",
+    title: "Carico Scarico DDT e Fatture — Tracciabilità HACCP",
     version: "Demo",
-    desc: "Carica DDT e fatture dei fornitori e tieni sotto controllo carico e scarico della merce.",
+    desc: "Acquisisci DDT e fatture dei fornitori, gestisci carico e scarico magazzino e registra i lotti per la tracciabilità HACCP.",
     features: [
-      "Acquisizione di DDT e fatture da file",
-      "Carico e scarico della merce",
+      "Acquisizione di DDT e fatture da file o foto",
+      "Carico e scarico della merce di magazzino",
       "Inserimento manuale del lotto per la tracciabilità HACCP"
     ],
     facts: { "Per": "Magazzino e cucina", "Demo": "Fino a 5 file" },
@@ -379,9 +447,9 @@ const APPS = [
   },
   {
     type: "android",
-    title: "PassMiki — Gestore Password",
+    title: "PassMiki — Gestore Password Android",
     version: "v1.4",
-    desc: "Una cassaforte digitale per password, PIN e codici, che resta sul tuo telefono.",
+    desc: "Una cassaforte digitale offline per password, PIN e codici, cifrata e salvata esclusivamente sul tuo telefono.",
     features: [
       "Dati cifrati e salvati solo sul dispositivo",
       "Generatore di password sicure con copia rapida",
